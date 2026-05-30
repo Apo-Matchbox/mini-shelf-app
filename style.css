@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 40px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+input {
+  margin: 20px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #222;
+  color: white;
+}
+
+.rank-a {
+  background-color: #d4edda;
+}
+
+.rank-b {
+  background-color: #fff3cd;
+}
+
+.rank-c {
+  background-color: #f8d7da;
+}
