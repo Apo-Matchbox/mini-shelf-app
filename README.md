@@ -3,7 +3,7 @@
 A shelf allocation optimizer that uses **ABC analysis** on shipping frequency data  
 to assign optimal warehouse locations, minimizing picking distance.
 
-![Demo](./screenshot.png)
+![Demo](./screenshot_05062026.png)
 
 ---
 
