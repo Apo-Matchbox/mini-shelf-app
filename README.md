@@ -1,6 +1,7 @@
 # Mini Shelf Management App
 
-This is a small prototype for warehouse shelf allocation.
+Warehouse Management System that optimizes shelf allocation
+using ABC analysis on shipping frequency data.
 
 ## Features
 
