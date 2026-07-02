@@ -50,3 +50,81 @@ th {
 .rank-c {
   background-color: #f8d7da;
 }
+
+.shelf-section {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 2px solid #eee;
+}
+
+.shelf-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.shelf-form {
+  width: 260px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.shelf-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.shelf-form input {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 10px;
+  box-sizing: border-box;
+}
+
+.shelf-form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.shelf-visual-area {
+  flex: 1;
+  text-align: center;
+}
+
+#shelfContainer {
+  width: 260px;
+  height: 360px;
+  margin: 40px auto;
+  position: relative;
+  border: 6px solid #333;
+  background-color: #e5e7eb;
+  transform: skewY(-8deg);
+}
+
+.shelf-level {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background-color: #333;
+}
+
+.shelf-depth {
+  position: absolute;
+  top: -35px;
+  right: -45px;
+  width: 45px;
+  height: 100%;
+  background-color: #d1d5db;
+  border: 6px solid #333;
+  transform: skewY(35deg);
+}

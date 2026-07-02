@@ -76,3 +76,32 @@ function displayItems(items) {
     itemTable.appendChild(row);
   }
 }
+
+function generateShelf() {
+  const width = document.getElementById("widthInput").value;
+  const depth = document.getElementById("depthInput").value;
+  const height = document.getElementById("heightInput").value;
+  const levels = Number(document.getElementById("levelInput").value);
+  const maxLoad = document.getElementById("loadInput").value;
+
+  const shelfContainer = document.getElementById("shelfContainer");
+  const shelfInfo = document.getElementById("shelfInfo");
+
+  shelfContainer.innerHTML = "";
+
+  const depthPanel = document.createElement("div");
+  depthPanel.className = "shelf-depth";
+  shelfContainer.appendChild(depthPanel);
+
+  for (let i = 1; i < levels; i++) {
+    const level = document.createElement("div");
+    level.className = "shelf-level";
+    level.style.top = `${(i / levels) * 100}%`;
+    shelfContainer.appendChild(level);
+  }
+
+  shelfInfo.textContent =
+    `Width: ${width}mm | Depth: ${depth}mm | Height: ${height}mm | Levels: ${levels} | Max Load: ${maxLoad}kg`;
+}
+
+generateShelf();
