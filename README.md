@@ -1,69 +1,121 @@
-# Warehouse Management System — Shelf Optimizer
+# AI Warehouse Layout & Slotting Optimizer
 
-A shelf allocation optimizer that uses **ABC analysis** on shipping frequency data  
-to assign optimal warehouse locations, minimizing picking distance.
+An AI-powered warehouse management platform for designing warehouse layouts,
+managing inventory locations, and optimizing storage allocation.
+
+The project started as an **ABC-based shelf allocation prototype** and is evolving
+into a **CAD-like 3D warehouse layout editor** with intelligent slotting optimization.
 
 ![Demo](./screenshot_05062026.png)
 
 ---
 
-## Features
+# Vision
+
+Build an intelligent warehouse platform where users can:
+
+- Design warehouse layouts in 3D
+- Manage warehouse objects (Shelves, AutoStore, Butler, Conveyors, etc.)
+- Generate storage locations automatically
+- Import inventory data
+- Optimize inventory placement using AI
+
+---
+
+# Current Features
 
 - 📂 Upload inventory data via CSV
-- 📊 Automatically ranks items by shipping frequency
-- 🏷️ Assigns shelf locations using ABC analysis
-  - **A** (high frequency) → nearest shelves
-  - **B** (medium frequency) → mid-range shelves  
-  - **C** (low frequency) → back shelves
-- 🎨 Color-coded visualization for instant readability
+- 📊 Rank items using ABC analysis based on shipping frequency
+- 🏷️ Automatically assign shelf locations
+- 🎨 Color-coded visualization of inventory priority
 
 ---
 
-## Tech Stack
+# In Development
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3)
-
-**Coming soon:** Python / FastAPI / PostgreSQL / Docker backend
-
----
-
-## How It Works
-CSV Input → Parse & Rank by Ship Count → ABC Classification → Assign Shelf Location → Display
-
-| Rank | Threshold | Location |
-|------|-----------|----------|
-| A | Top 20% by ship count | Front shelves (A-zone) |
-| B | Next 30% | Mid shelves (B-zone) |
-| C | Bottom 50% | Back shelves (C-zone) |
+- 🚧 CAD-like 3D warehouse layout editor
+- 🚧 Floor management
+- 🚧 Shelf object placement
+- 🚧 Shelf property editor (Width / Depth / Height / Levels)
+- 🚧 Multi-shelf warehouse design
 
 ---
 
-## Getting Started
+# Future Features
 
-```bash
-git clone https://github.com/Apo-Matchbox/mini-shelf-app.git
-cd mini-shelf-app
-open index.html   # No build step needed
-```
-
-Upload `sample.csv` to see it in action.
-
----
-
-## CSV Format
-
-```csv
-item_id,item_name,ship_count
-1001,Bolt,120
-1002,Nut,80
-1003,Hammer,30
-```
+- 🤖 AI-based slotting optimization
+- 📦 Existing inventory CSV import
+- 📥 Incoming inventory CSV import
+- 🏭 Multi-floor warehouse support
+- 🤖 AutoStore support
+- 🚜 Butler system support
+- 🔄 Conveyor system support
+- 🔗 SAP integration
+- 📊 Warehouse simulation dashboard
 
 ---
 
-## Background
+# Roadmap
 
-Inspired by real logistics experience managing warehouse operations  
-and analyzing 3M+ order records at a manufacturing distributor.
+### v0.1
+- 3D warehouse canvas
+- Floor creation
+
+### v0.2
+- Add shelf objects
+- Edit shelf properties
+
+### v0.3
+- Multiple shelves
+- Drag & drop objects
+
+### v0.4
+- Generate warehouse locations
+
+### v0.5
+- Existing inventory CSV import
+
+### v0.6
+- Incoming inventory CSV import
+
+### v0.7
+- Rule-based slotting optimization
+
+### v1.0
+- AI-powered warehouse slotting optimization
+
+---
+
+# Tech Stack
+
+## Current
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Next
+
+- Three.js
+- Python
+- Flask
+
+## Future
+
+- React
+- React Three Fiber
+- PostgreSQL
+- OR-Tools
+- PyTorch
+
+---
+
+# Background
+
+Inspired by seven years of experience in warehouse operations,
+inventory optimization, SAP-based logistics, and process improvement
+at an industrial MRO distributor.
+
+The goal of this project is to build an intelligent warehouse platform
+that combines 3D warehouse design, inventory management,
+and AI-powered slotting optimization.
