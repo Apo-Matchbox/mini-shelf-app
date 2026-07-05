@@ -1,62 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mini Shelf App</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <main>
-    <h1>Mini Shelf Management App</h1>
-    <p>Upload a CSV file to rank items and assign shelf locations.</p>
-
-    <input type="file" id="csvFile" accept=".csv" />
-
-    <table>
-      <thead>
-        <tr>
-          <th>Item ID</th>
-          <th>Item Name</th>
-          <th>Ship Count</th>
-          <th>Rank</th>
-          <th>Location</th>
-        </tr>
-      </thead>
-      <tbody id="itemTable"></tbody>
-    </table>
-    <section class="shelf-section">
-      <h2>Shelf Configuration</h2>
-
-      <div class="shelf-layout">
-        <div class="shelf-form">
-          <label for="widthInput">Width</label>
-          <input id="widthInput" type="number" value="1000" />
-
-          <label for="depthInput">Depth</label>
-          <input id="depthInput" type="number" value="500" />
-
-          <label for="heightInput">Height</label>
-          <input id="heightInput" type="number" value="2000" />
-
-          <label for="levelInput">Number of Levels</label>
-          <input id="levelInput" type="number" value="5" />
-
-          <label for="loadInput">Max Load</label>
-          <input id="loadInput" type="number" value="500" />
-
-          <button type="button" onclick="generateShelf()">Generate Shelf</button>
-        </div>
-
-        <div class="shelf-visual-area">
-          <h3>3D Shelf View</h3>
-          <p id="shelfInfo"></p>
-          <div id="shelfContainer"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mini-shelf-app-v0</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
