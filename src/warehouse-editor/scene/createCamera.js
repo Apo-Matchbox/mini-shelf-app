@@ -10,7 +10,7 @@ export function createCamera(container) {
     1000
   );
 
-  camera.position.set(20, 20, 20);
+  camera.position.set(35, 35, 35);
   camera.lookAt(0, 0, 0);
 
   return camera;
