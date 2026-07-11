@@ -1,7 +1,7 @@
 import * as THREE from "three";
 
-export function createFloor() {
-    const geometry = new THREE.PlaneGeometry(40, 40);
+export function createFloor(width, depth) {
+    const geometry = new THREE.PlaneGeometry(width, depth);
 
     const material = new THREE.MeshStandardMaterial({
         color: 0xd1d5db,
