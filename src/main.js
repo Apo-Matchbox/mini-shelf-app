@@ -5,4 +5,3 @@ const app = document.querySelector("#app");
 
 const editor = new WarehouseEditor(app);
 editor.start();
-

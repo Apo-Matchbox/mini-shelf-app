@@ -58,30 +58,38 @@ Build an intelligent warehouse platform where users can:
 # Roadmap
 
 ### v0.1
+
 - 3D warehouse canvas
 - Floor creation
 
 ### v0.2
+
 - Add shelf objects
 - Edit shelf properties
 
 ### v0.3
+
 - Multiple shelves
 - Drag & drop objects
 
 ### v0.4
+
 - Generate warehouse locations
 
 ### v0.5
+
 - Existing inventory CSV import
 
 ### v0.6
+
 - Incoming inventory CSV import
 
 ### v0.7
+
 - Rule-based slotting optimization
 
 ### v1.0
+
 - AI-powered warehouse slotting optimization
 
 ---

@@ -17,10 +17,7 @@ export class WarehouseEditor {
         this.camera = createCamera(this.container);
         this.renderer = createRenderer(this.container);
 
-        this.controls = createControls(
-            this.camera,
-            this.renderer.domElement
-        );
+        this.controls = createControls(this.camera, this.renderer.domElement);
 
         window.addEventListener("resize", () => {
             this.onResize();
