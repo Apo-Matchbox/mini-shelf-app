@@ -367,3 +367,57 @@ code {
         border-left: 0;
     }
 }
+
+.shelf-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.shelf-form[hidden] {
+    display: none;
+}
+
+.shelf-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--text-h);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.shelf-form__field input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text-h);
+    box-sizing: border-box;
+}
+
+.shelf-form__field input:focus {
+    border-color: var(--accent);
+    outline: 2px solid var(--accent-bg);
+}
+
+.shelf-form__input-group {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 24px;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+}
+
+.shelf-form__input-group input {
+    width: 100%;
+    min-width: 0;
+}
+
+.shelf-form__input-group > span {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 400;
+    white-space: nowrap;
+}
