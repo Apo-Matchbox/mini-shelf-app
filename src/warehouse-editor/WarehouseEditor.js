@@ -5,6 +5,8 @@ import { createRenderer } from "./scene/createRenderer.js";
 import { createFloor } from "./objects/createFloor.js";
 import { createGrid } from "./objects/createGrid.js";
 
+import { createControls } from './scene/createControls.js';
+
 export class WarehouseEditor {
   constructor(container) {
     this.container = container;
@@ -12,6 +14,15 @@ export class WarehouseEditor {
     this.scene = createScene();
     this.camera = createCamera(this.container);
     this.renderer = createRenderer(this.container);
+
+    this.controls = createControls(
+        this.camera,
+        this.renderer.domElement
+    );
+
+    window.addEventListener("resize", () => {
+        this.onResize();
+    });
   }
 
   start() {
@@ -21,6 +32,19 @@ export class WarehouseEditor {
     this.scene.add(floor);
     this.scene.add(grid);
 
+    this.renderer.setAnimationLoop(() => {
+    this.controls.update();
     this.renderer.render(this.scene, this.camera);
+    });
+  }
+
+  onResize() {
+    const width = this.container.clientWidth;
+    const height = this.container.clientHeight;
+
+    this.camera.aspect = width / height;
+    this.camera.updateProjectionMatrix();
+
+    this.renderer.setSize(width, height);
   }
 }
