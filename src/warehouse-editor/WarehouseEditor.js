@@ -25,7 +25,11 @@ export class WarehouseEditor {
     }
 
     start() {
-        const floor = createFloor();
+        const floorConfig = {
+            width: 40,
+            depth: 40,
+        };
+        const floor = createFloor(floorConfig.width, floorConfig.depth);
         const grid = createGrid();
 
         this.scene.add(floor);
